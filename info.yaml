@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id:     482130493849326593       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        "Control_de_Tanque_de_Almacenamiento"      # Project title
+  wokwi_id:     482131299685426177       # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title:        "Control de Tanque de Almacenamiento"      # Project title
   author:       "MiguelMaoc"      # Your name
   discord:      "mke"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "descripción"      # One line description of what your project does
+  description:  "descrip"      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
